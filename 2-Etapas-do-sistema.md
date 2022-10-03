@@ -1,7 +1,3 @@
-# Etapas do sistema
-
-- O sistema será trabalhado em 6 etapas que podem ser conferidas a seguir
-
 ## Etapa I
 
 - Na etapa I é trabalhado a tokenização e mapeamento do arquivo `D`, fazendo a leitura linha a linha do arquivo onde as 4 primeiras colunas irá representar as chaves da hash `itens`, possuindo as linhas onde as chaves aparecem como valores, e a coluna 5 irá reprentar as `classes`.
