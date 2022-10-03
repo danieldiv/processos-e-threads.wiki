@@ -11,7 +11,7 @@
 - [Exemplo] Ao fazer a leitura das linhas `8, 9 e 10` a tokenização será feita da seguinte maneira
 
 <div>
-  <img src="https://github.com/danieldiv/processos-e-threads/blob/main/src/resource/imgs/linhasD.png" width=30%>
+  <img src="https://github.com/danieldiv/processos-e-threads/blob/main/src/resource/imgs/linhasD.png" width=35%>
 </div>
 
 - Faz a leitura da linha `8` e chama um metodo de tokenização, que irá separar a string em varios tokens utilizando a `,` como separador, cada token será utilizando como chave adicionando a linha `8` em um vetor de valores para cada item. O mesmo processo será realizado na linha `9` e `10`.
@@ -38,7 +38,7 @@
 - Na etapa II segue um processo bem parecido com a etapa I, com a diferença de que agora será feita a leitura do arquivo `T`, e sua tokenização irá utilizar a linha como chave e as 4 primeiras colunas como valores. A hash utilizada será a `tarefasT`
 
 <div>
-  <img src="https://github.com/danieldiv/processos-e-threads/blob/main/src/resource/imgs/linhasT.png" width=30%>
+  <img src="https://github.com/danieldiv/processos-e-threads/blob/main/src/resource/imgs/linhasT.png" width=35%>
 </div>
 
 - [Exemplo] Ao fazer a leitura das linhas `29, 30 e 31` a hash `tarefasT` ficará da seguinte maneira
