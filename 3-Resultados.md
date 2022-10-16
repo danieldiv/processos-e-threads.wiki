@@ -1,6 +1,6 @@
 <div align="justify">
 
-## Resultados encontrados
+## Resultados das classes encontradas
 
 ![Scrennshot](imgs/res1.png "grafio tempo")
 ![Scrennshot](imgs/res2.png "grafio tempo")
