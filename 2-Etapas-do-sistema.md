@@ -1,3 +1,5 @@
+<div align="justify">
+
 ## Etapa I
 
 - Na etapa I é trabalhado a tokenização e mapeamento do arquivo `D`, fazendo a leitura linha a linha do arquivo onde as 4 primeiras colunas irá representar as chaves da hash `itens`, possuindo as linhas onde as chaves aparecem como valores, e a coluna 5 irá reprentar as `classes`.
@@ -49,8 +51,16 @@
 
 ## Etapa III
 
+- Na etapa III é necessário que as etapas I e II estejam concluídas, pois atravez delas sera feita as intercessoes das **combinações** realizadas. Para que seja feita a **intercessão** é utilizado `2` vetores, o primeiro representa a `combinação` e o segundo representa as `classes`, nos vetores das **combinações** pode acontecer de exitir mais de uma chave na **combinação**, sendo necessário realizar a **intercessão** primeiro entre um combinação para depois testar com as `classes`.
+
 ## Etapa IV
+
+- A etapa IV é onde será utilizada a `cache`, para que seja possivel armazenar o resultado das `intercessoes` já realizadas. Para o seu funcionamento primeiro é feita a busca da combinação em cache, caso existe, apenas se utiliza do resultado, caso contrario, é feito processamento para realizar as intercessoes e encontrar as pontuacoes de cada classe.
+
+- Nesta etapa a modificação feita é para **otimização**, porém não foi possível analizar até o momento se houve um ganho de tempo ao se buscar primeiro em cache, pois a quantidade de `dados` utilizados para teste é pequena.
 
 ## Etapa V
 
 ## Etapa VI
+
+</div>
