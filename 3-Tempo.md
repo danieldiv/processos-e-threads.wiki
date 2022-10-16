@@ -4,7 +4,7 @@
 
 > Os teste foram realizados pelo WSL no Windows 10
 
-- Os tempos podem ser encontrados na tabela abaixo
+- Os tempos (segundos) podem ser encontrados na tabela abaixo
 
 | Leitura  | Processamento | Intercessoes |
 | -------- | ------------- | ------------ |
