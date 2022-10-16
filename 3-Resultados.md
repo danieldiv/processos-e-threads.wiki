@@ -1,5 +1,10 @@
 <div align="justify">
 
+## Resultados encontrados
+
+![Scrennshot](imgs/res1.png "grafio tempo")
+![Scrennshot](imgs/res2.png "grafio tempo")
+
 - Teste realizado utilizando uma media de 10 tempos analisados, é possível observar que o tempo de intercessões é o mais custoso. Tempo analisado em segundos.
 
 > Os teste foram realizados pelo WSL no Windows 10
@@ -21,6 +26,6 @@
 
 ### Média dos tempos
 
-![Scrennshot](imgs/grafico-tempo.png "grafio tempo")
+![Scrennshot](imgs/grafico_tempo.png "grafio tempo")
 
 </div>
