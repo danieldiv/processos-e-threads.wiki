@@ -4,7 +4,7 @@
 
 > Os teste foram realizados pelo WSL no Windows 10
 
-- Os tempos (segundos) podem ser encontrados na tabela abaixo
+- Os tempos podem ser encontrados na tabela abaixo
 
 | Leitura  | Processamento | Intercessoes |
 | -------- | ------------- | ------------ |
@@ -19,7 +19,7 @@
 | 0.000947 | 0.000985      | 0.016693     |
 | 0.001465 | 0.001158      | 0.017491     |
 
-### Média dos tempos
+### Média dos tempos (segundos)
 
 ![Scrennshot](imgs/grafico-tempo.png "grafio tempo")
 
