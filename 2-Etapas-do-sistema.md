@@ -63,6 +63,16 @@
 
 ## Etapa V
 
+- Antes de começar a falar sobre as duas novas politicas adicionadas, é importante detalhar como esta o funcionamento até agora. Inicialmente se utilizava uma programação procedural, sendo utilizada uma politica do `FIFO`, onde após fazer a **leitura**, **normalização** e **combinacao** dos dados, é processada cada combinação realizada de cada processo e apresentado a sua possivel `classe`. Nesta politica ao se executar um processo ele já é finalizado.
+
+> É possivel comparar com uma estrutura em lote, ou seja, o processo é não preemptivo
+
+- As duas novas politicas adicionadas `Menor job primeiro (LJF)` e `Maior job primeiro (BJF)` estão utilizando um modelo semelhante aos pacotes de dados de Internet. Onde os dados não são entregues todos de uma vez, e são enviados varios pequenos pacotes que ao final são combinados em uma informação.
+
+- Trazendo para a logica do `escalonador`, as **combinaçoes** já realizadas para cada processo serão quebradas em varios pacotes, ao se fazer isso é necessario colocar um identificar para falar a qual **processo** o `pacote` pertence. Cada pacate é adicionado em um mapeamento, onde é separado pelo tamanho das combinações, ou seja, uma combinação menor é mais rapida de fazer intercessao do que uma combinação maior.
+
+- Para fazer a politicas funcionarem, foram feitas modificações em quase todo o código, e por consequencia a complexidade do sistema aumentou bastante, o que se fez necessário a utilização de templates para melhor aproveitamento das chamadas das funções. Apesar de estar mais complexo, o ganho de performance é consideravel, o que pode se conferido na pagina [Resultados V](https://github.com/danieldiv/processos-e-threads/wiki/4-Resultados-V).
+
 ## Etapa VI
 
 </div>
