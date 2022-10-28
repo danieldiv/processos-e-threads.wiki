@@ -6,8 +6,8 @@ Como na `etapa V` é adicionada duas novas politicas de escalonamento, será apr
 
 ## Roudin Robin (FIFO)
 
-![Scrennshot](imgs/res-fifo-1.png "grafico tempo fifo")
-![Scrennshot](imgs/res-fifo-2.png "grafico tempo fifo")
+![Scrennshot](imgs/res-f-1.png "grafico tempo fifo 1")
+![Scrennshot](imgs/res-f-2.png "grafico tempo fifo 2")
 
 ### Tempo
 
@@ -24,13 +24,12 @@ Como na `etapa V` é adicionada duas novas politicas de escalonamento, será apr
 | 0.001511 | 0.001584      | 0.017770     |
 | 0.001023 | 0.001095      | 0.016272     |
 | 0.000939 | 0.000982      | 0.016569     |
+| 0.000939 | 0.000982      | 0.016569     |
 | 0.000941 | 0.001118      | 0.014415     |
 | 0.000956 | 0.000993      | 0.016802     |
 | 0.001823 | 0.001989      | 0.016054     |
 | 0.000996 | 0.001080      | 0.014514     |
 | 0.000947 | 0.000985      | 0.016693     | -->
-
-| 0.001465 | 0.001158 | 0.017491 |
 
 ## Menor job primeiro
 

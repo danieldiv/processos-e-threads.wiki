@@ -2,8 +2,8 @@
 
 ## Resultados das classes encontradas
 
-![Scrennshot](imgs/res1.png "grafico tempo")
-![Scrennshot](imgs/res2.png "grafico tempo")
+![Scrennshot](imgs/res1.png "grafico tempo 1")
+![Scrennshot](imgs/res2.png "grafico tempo 2")
 
 ## Tempo
 
