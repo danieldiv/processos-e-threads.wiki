@@ -6,12 +6,12 @@ Como na `etapa V` é adicionada duas novas politicas de escalonamento, será apr
 
 ## Roudin Robin (FIFO)
 
-![Scrennshot](imgs/res1.png "grafico tempo")
-![Scrennshot](imgs/res2.png "grafico tempo")
+![Scrennshot](imgs/res-fifo-1.png.png "grafico tempo")
+![Scrennshot](imgs/res-fifo-2.png.png "grafico tempo")
 
 ### Tempo
 
-- Teste realizado utilizando uma media de 10 tempos analisados, é possível observar que o tempo de intercessões é o mais custoso.
+<!-- - Teste realizado utilizando uma media de 10 tempos analisados, é possível observar que o tempo de intercessões é o mais custoso.
 
 > Os teste foram realizados pelo WSL no Windows 10
 
@@ -28,17 +28,18 @@ Como na `etapa V` é adicionada duas novas politicas de escalonamento, será apr
 | 0.000956 | 0.000993      | 0.016802     |
 | 0.001823 | 0.001989      | 0.016054     |
 | 0.000996 | 0.001080      | 0.014514     |
-| 0.000947 | 0.000985      | 0.016693     |
-| 0.001465 | 0.001158      | 0.017491     |
+| 0.000947 | 0.000985      | 0.016693     | -->
+
+| 0.001465 | 0.001158 | 0.017491 |
 
 ## Menor job primeiro
 
-![Scrennshot](imgs/res1.png "grafico tempo")
-![Scrennshot](imgs/res2.png "grafico tempo")
+<!-- ![Scrennshot](imgs/res1.png "grafico tempo") -->
+<!-- ![Scrennshot](imgs/res2.png "grafico tempo") -->
 
 ### Tempo
 
-- Teste realizado utilizando uma media de 10 tempos analisados, é possível observar que o tempo de intercessões é o mais custoso.
+<!-- - Teste realizado utilizando uma media de 10 tempos analisados, é possível observar que o tempo de intercessões é o mais custoso.
 
 > Os teste foram realizados pelo WSL no Windows 10
 
@@ -56,16 +57,16 @@ Como na `etapa V` é adicionada duas novas politicas de escalonamento, será apr
 | 0.001823 | 0.001989      | 0.016054     |
 | 0.000996 | 0.001080      | 0.014514     |
 | 0.000947 | 0.000985      | 0.016693     |
-| 0.001465 | 0.001158      | 0.017491     |
+| 0.001465 | 0.001158      | 0.017491     | -->
 
 ## Maior job primeiro
 
-![Scrennshot](imgs/res1.png "grafico tempo")
-![Scrennshot](imgs/res2.png "grafico tempo")
+<!-- ![Scrennshot](imgs/res1.png "grafico tempo")
+![Scrennshot](imgs/res2.png "grafico tempo") -->
 
 ### Tempo
 
-- Teste realizado utilizando uma media de 10 tempos analisados, é possível observar que o tempo de intercessões é o mais custoso.
+<!-- - Teste realizado utilizando uma media de 10 tempos analisados, é possível observar que o tempo de intercessões é o mais custoso.
 
 > Os teste foram realizados pelo WSL no Windows 10
 
@@ -83,6 +84,6 @@ Como na `etapa V` é adicionada duas novas politicas de escalonamento, será apr
 | 0.001823 | 0.001989      | 0.016054     |
 | 0.000996 | 0.001080      | 0.014514     |
 | 0.000947 | 0.000985      | 0.016693     |
-| 0.001465 | 0.001158      | 0.017491     |
+| 0.001465 | 0.001158      | 0.017491     | -->
 
 </div>
