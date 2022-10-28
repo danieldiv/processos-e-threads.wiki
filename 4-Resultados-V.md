@@ -6,6 +6,9 @@ Como na `etapa V` é adicionada duas novas politicas de escalonamento, será apr
 
 ## Roudin Robin (FIFO)
 
+![Scrennshot](imgs/res1.png "grafico tempo")
+![Scrennshot](imgs/res2.png "grafico tempo")
+
 ### Tempo
 
 - Teste realizado utilizando uma media de 10 tempos analisados, é possível observar que o tempo de intercessões é o mais custoso.
@@ -27,12 +30,12 @@ Como na `etapa V` é adicionada duas novas politicas de escalonamento, será apr
 | 0.000996 | 0.001080      | 0.014514     |
 | 0.000947 | 0.000985      | 0.016693     |
 | 0.001465 | 0.001158      | 0.017491     |
-
-![Scrennshot](imgs/res1.png "grafico tempo")
-![Scrennshot](imgs/res2.png "grafico tempo")
 
 ## Menor job primeiro
 
+![Scrennshot](imgs/res1.png "grafico tempo")
+![Scrennshot](imgs/res2.png "grafico tempo")
+
 ### Tempo
 
 - Teste realizado utilizando uma media de 10 tempos analisados, é possível observar que o tempo de intercessões é o mais custoso.
@@ -54,9 +57,6 @@ Como na `etapa V` é adicionada duas novas politicas de escalonamento, será apr
 | 0.000996 | 0.001080      | 0.014514     |
 | 0.000947 | 0.000985      | 0.016693     |
 | 0.001465 | 0.001158      | 0.017491     |
-
-![Scrennshot](imgs/res1.png "grafico tempo")
-![Scrennshot](imgs/res2.png "grafico tempo")
 
 ## Maior job primeiro
 
