@@ -61,8 +61,8 @@ Como na `etapa V` é adicionada duas novas politicas de escalonamento, será apr
 
 ## Maior job primeiro
 
-![Scrennshot](imgs/res-big-job-first-1.png "grafico tempo bjf 1")
-![Scrennshot](imgs/res-big-job-first-2.png "grafico tempo bjf 2")
+![Scrennshot](imgs/res-bjf-1.png "grafico tempo bjf 1")
+![Scrennshot](imgs/res-bjf-2.png "grafico tempo bjf 2")
 
 ### Tempo
 
