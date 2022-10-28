@@ -33,9 +33,10 @@ Como na `etapa V` é adicionada duas novas politicas de escalonamento, será apr
 
 ## Menor job primeiro
 
-<!-- ![Scrennshot](imgs/res1.png "grafico tempo") -->
-<!-- ![Scrennshot](imgs/res2.png "grafico tempo") -->
+![Scrennshot](imgs/res-ljf-1.png "grafico tempo ljf 1")
+![Scrennshot](imgs/res-ljf-2.png "grafico tempo ljf 2")
 
+<!--
 ### Tempo
 
 <!-- - Teste realizado utilizando uma media de 10 tempos analisados, é possível observar que o tempo de intercessões é o mais custoso.
