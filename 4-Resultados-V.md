@@ -1,6 +1,8 @@
 <div align="justify">
 
-Como na `etapa V` é adicionada duas novas politicas de escalonamento, será apresentado 3 resultados, o primeiro sendo o **Roudin Robin (FIFO)**, o segundo **Menor job primeiro** e por fim **Maior job primeiro**. Devido a mudanças significativas no código o tempo de intercessoes em todas as politicas teve um aumento.
+Como na `etapa V` é adicionada duas novas politicas de escalonamento, será apresentado 3 resultados, o primeiro sendo o **Roudin Robin (FIFO)**, o segundo **Menor job primeiro** e por fim **Maior job primeiro**. Devido a mudanças significativas no código o tempo de intercessoes em todas as politicas teve um aumento. O tempo observado esta em segundos.
+
+> A leitura dos arquivos `D` e `T` ocorrem apenas uma vez na execução do código, portanto para analizar o tempo de leitura é necessário executar a aplicação **10** vezes.
 
 # Politicas
 
@@ -11,53 +13,38 @@ Como na `etapa V` é adicionada duas novas politicas de escalonamento, será apr
 
 ### Tempo
 
-<!-- - Teste realizado utilizando uma media de 10 tempos analisados, é possível observar que o tempo de intercessões é o mais custoso.
-
-> Os teste foram realizados pelo WSL no Windows 10
-
-- Os tempos em (segundos) podem ser encontrados na tabela abaixo
-  - O tempo de processamento é obtido pelo tempo total do escalonador menos o tempo de intercessões
-
-| Leitura  | Processamento | Intercessoes |
-| -------- | ------------- | ------------ |
-| 0.000913 | 0.001085      | 0.015248     |
-| 0.001511 | 0.001584      | 0.017770     |
-| 0.001023 | 0.001095      | 0.016272     |
-| 0.000939 | 0.000982      | 0.016569     |
-| 0.000939 | 0.000982      | 0.016569     |
-| 0.000941 | 0.001118      | 0.014415     |
-| 0.000956 | 0.000993      | 0.016802     |
-| 0.001823 | 0.001989      | 0.016054     |
-| 0.000996 | 0.001080      | 0.014514     |
-| 0.000947 | 0.000985      | 0.016693     | -->
+| Leitura  | Intercessoes | Processamento |
+| -------- | ------------ | ------------- |
+| 0.000913 | 0.014766     | 0.001455      |
+| 0.001511 | 0.017681     | 0.00992       |
+| 0.001023 | 0.017097     | 0.000987      |
+| 0.000939 | 0.018272     | 0.001156      |
+| 0.000939 | 0.113028     | 0.00387       |
+| 0.000941 | 0.057011     | 0.003493      |
+| 0.000956 | 0.018119     | 0.001237      |
+| 0.001823 | 0.017937     | 0.001336      |
+| 0.000996 | 0.015757     | 0.001145      |
+| 0.000947 | 0.016857     | 0.001345      |
 
 ## Menor job primeiro
 
 ![Scrennshot](imgs/res-ljf-1.png "grafico tempo ljf 1")
 ![Scrennshot](imgs/res-ljf-2.png "grafico tempo ljf 2")
 
-<!--
 ### Tempo
 
-<!-- - Teste realizado utilizando uma media de 10 tempos analisados, é possível observar que o tempo de intercessões é o mais custoso.
-
-> Os teste foram realizados pelo WSL no Windows 10
-
-- Os tempos em (segundos) podem ser encontrados na tabela abaixo
-  - O tempo de processamento é obtido pelo tempo total do escalonador menos o tempo de intercessões
-
-| Leitura  | Processamento | Intercessoes |
-| -------- | ------------- | ------------ |
-| 0.000913 | 0.001085      | 0.015248     |
-| 0.001511 | 0.001584      | 0.017770     |
-| 0.001023 | 0.001095      | 0.016272     |
-| 0.000939 | 0.000982      | 0.016569     |
-| 0.000941 | 0.001118      | 0.014415     |
-| 0.000956 | 0.000993      | 0.016802     |
-| 0.001823 | 0.001989      | 0.016054     |
-| 0.000996 | 0.001080      | 0.014514     |
-| 0.000947 | 0.000985      | 0.016693     |
-| 0.001465 | 0.001158      | 0.017491     | -->
+| Leitura  | Intercessoes | Processamento |
+| -------- | ------------ | ------------- |
+| 0.000913 | 0.017371     | 0.001134      |
+| 0.001511 | 0.016596     | 0.001095      |
+| 0.001023 | 0.034119     | 0.002900      |
+| 0.000939 | 0.017659     | 0.001496      |
+| 0.000939 | 0.017601     | 0.001768      |
+| 0.000941 | 0.018937     | 0.001191      |
+| 0.000956 | 0.015855     | 0.001030      |
+| 0.001823 | 0.053288     | 0.001270      |
+| 0.000996 | 0.016963     | 0.001215      |
+| 0.000947 | 0.016866     | 0.001580      |
 
 ## Maior job primeiro
 
@@ -66,24 +53,17 @@ Como na `etapa V` é adicionada duas novas politicas de escalonamento, será apr
 
 ### Tempo
 
-<!-- - Teste realizado utilizando uma media de 10 tempos analisados, é possível observar que o tempo de intercessões é o mais custoso.
-
-> Os teste foram realizados pelo WSL no Windows 10
-
-- Os tempos em (segundos) podem ser encontrados na tabela abaixo
-  - O tempo de processamento é obtido pelo tempo total do escalonador menos o tempo de intercessões
-
-| Leitura  | Processamento | Intercessoes |
-| -------- | ------------- | ------------ |
-| 0.000913 | 0.001085      | 0.015248     |
-| 0.001511 | 0.001584      | 0.017770     |
-| 0.001023 | 0.001095      | 0.016272     |
-| 0.000939 | 0.000982      | 0.016569     |
-| 0.000941 | 0.001118      | 0.014415     |
-| 0.000956 | 0.000993      | 0.016802     |
-| 0.001823 | 0.001989      | 0.016054     |
-| 0.000996 | 0.001080      | 0.014514     |
-| 0.000947 | 0.000985      | 0.016693     |
-| 0.001465 | 0.001158      | 0.017491     | -->
+| Leitura  | Intercessoes | Processamento |
+| -------- | ------------ | ------------- |
+| 0.000913 | 0.016798     | 0.001421      |
+| 0.001511 | 0.039520     | 0.002831      |
+| 0.001023 | 0.018674     | 0.001198      |
+| 0.000939 | 0.020440     | 0.001816      |
+| 0.000939 | 0.018529     | 0.001472      |
+| 0.000941 | 0.017781     | 0.001166      |
+| 0.000956 | 0.016836     | 0.001277      |
+| 0.001823 | 0.016176     | 0.001129      |
+| 0.000996 | 0.016481     | 0.001270      |
+| 0.000947 | 0.017046     | 0.001174      |
 
 </div>
