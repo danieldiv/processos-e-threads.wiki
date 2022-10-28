@@ -1,5 +1,5 @@
-`FIFO` -> _first in, first out_ (**primeiro a entrar, primeiro a sair**)
+`FIFO` -> primeiro a entrar, primeiro a sair (_first in, first out_)
 
-`LJF` -> _lower job first_ (**Menor job primeiro**)
+`LJF` -> Menor job primeiro (_lower job first_)
 
-`BJF` -> _bigger job first_ (**Maior job primeiro**)
+`BJF` -> Maior job primeiro (_bigger job first_)
