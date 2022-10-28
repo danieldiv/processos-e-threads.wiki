@@ -45,19 +45,21 @@
   - `30` -> `1,7.2`, `2,3.2`, `3,6.0`, `4,1.8`
   - `31` -> `1,5.4`, `2,3.9`, `3,1.7`, `4,0.4`
 
-- Após o mapeamento da hash é feita uma permutação dos valores das `tarefasT` com as chaves dos `itens`, onde será feita a seleção apenas dos itens em comum salvando em uma nova hash com os valores removidos, ou seja, caso o valor `3,6.0` não exista na hash `itens`, não tem a necessidade de manter o valor salvo.
+- Após o mapeamento da hash é feita a combinação dos valores das `tarefasT` com as chaves dos `itens`, onde inicialmente será feito a seleção apenas dos itens em comum salvando em uma nova hash com os valores removidos, ou seja, caso o valor `3,6.0` não exista na hash `itens`, não tem a necessidade de manter o valor salvo.
 
-- Nesta etapa não foi utilizado a coluna `5`, pois na etapa III será feita a intercessão dos valores das `tarefasT` com os de `itens`, para que seja possivel encontrar a classe pertencente as `tarefasT`.
+- Nesta etapa não foi utilizado a coluna `5`, pois na etapa III será feita a intercessão dos valores das `tarefasT` com os de `itens` e posteriormente com as `classes`, para que seja possivel encontrar as **classes** pertencente as `tarefasT`.
 
 ## Etapa III
 
-- Na etapa III é necessário que as etapas I e II estejam concluídas, pois atravez delas sera feita as intercessoes das **combinações** realizadas. Para que seja feita a **intercessão** é utilizado `2` vetores, o primeiro representa a `combinação` e o segundo representa as `classes`, nos vetores das **combinações** pode acontecer de exitir mais de uma chave na **combinação**, sendo necessário realizar a **intercessão** primeiro entre um combinação para depois testar com as `classes`.
+- Na etapa III é necessário que as etapas I e II estejam concluídas, pois atravez delas sera feita as intercessões das **combinações** realizadas. Para que seja feita a **intercessão** é utilizado `2` vetores, o primeiro representa a `combinação` e o segundo representa as `classes`, nos vetores das **combinações** pode acontecer de exitir mais de uma chave na **combinação**, sendo necessário realizar a **intercessão** primeiro entre as combinações até restar apenas um vetor, para depois testar com as `classes`.
 
 ## Etapa IV
 
-- A etapa IV é onde será utilizada a `cache`, para que seja possivel armazenar o resultado das `intercessoes` já realizadas. Para o seu funcionamento primeiro é feita a busca da combinação em cache, caso existe, apenas se utiliza do resultado, caso contrario, é feito processamento para realizar as intercessoes e encontrar as pontuacoes de cada classe.
+- A etapa IV é onde será utilizada a `cache` para que seja possivel armazenar o resultado das `intercessoes` já realizadas. Para o seu funcionamento, primeiro é feita a busca da combinação em cache, caso exista, apenas se utiliza o resultado, caso contrario, é feito o processamento para realizar as intercessoes e encontrar as pontuacoes de cada classe.
 
-- Nesta etapa a modificação feita é para **otimização**, porém não foi possível analizar até o momento se houve um ganho de tempo ao se buscar primeiro em cache, pois a quantidade de `dados` utilizados para teste é pequena.
+- Nesta etapa a modificação feita é para **otimização**, porém não foi possível analizar se houve um ganho de tempo ao se buscar primeiro em cache, pois a quantidade de `dados` utilizados para teste é pequena.
+
+> A politica utilizada até esta etapa é a **Roudin Robin (FIFO)**
 
 ## Etapa V
 
