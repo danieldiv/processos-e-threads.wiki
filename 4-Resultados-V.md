@@ -2,7 +2,7 @@
 
 Como na `etapa V` é adicionada duas novas politicas de escalonamento, será apresentado 3 resultados, o primeiro sendo o **Roudin Robin (FIFO)**, o segundo **Menor job primeiro** e por fim **Maior job primeiro**. Devido a mudanças significativas no código o tempo de intercessoes em todas as politicas teve um aumento. O tempo observado esta em segundos.
 
-> A leitura dos arquivos `D` e `T` ocorrem apenas uma vez na execução do código, portanto para analizar o tempo de leitura é necessário executar a aplicação **10** vezes.
+> A leitura dos arquivos `D` e `T` ocorrem apenas uma vez na execução do código, portanto para analizar o tempo de leitura se fez necessário executar a aplicação **10** vezes.
 
 # Politicas
 
@@ -71,5 +71,9 @@ Como na `etapa V` é adicionada duas novas politicas de escalonamento, será apr
 - No gráfico abaixo é possivel analizar a média dos tempos encontrados acima. Como o tempo foi dado em segundos e esta abaixo de zero, inicialmente foi multiplicado todos os valores por `1000` para ficar em um intervalo maior ou igual a zero, em seguida é feito o desvio padrão e também multiplicado por `1000` para manter o mesmo padrão. Após aplicar a normalização o resultado apresentou valores negativos, para corrigir foi somado `1` em cada valor do resultado.
 
 ![Scrennshot](imgs/grafico-tempo-normalizado.png "grafico tempo fifo 1")
+
+### Tempo de leitura
+
+> É contabili
 
 </div>

@@ -27,4 +27,6 @@
 | 0.000947 | 0.000985      | 0.016693     |
 | 0.001465 | 0.001158      | 0.017491     |
 
+![Scrennshot](imgs/grafico_tempo.png "grafico tempo")
+
 </div>
