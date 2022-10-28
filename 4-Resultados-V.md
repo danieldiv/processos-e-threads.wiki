@@ -1,8 +1,20 @@
 <div align="justify">
 
-Como na `etapa V` é adicionada uma nova politica de escalonamento, será apresentado 3 resultados, o primeiro sendo o **Roudin Robin (FIFO)**, o segundo **Menor job primeiro** e por fim **Maior job primeiro**. Devido a mudanças significativas no código o tempo de intercessoes em todas as politicas teve um aumento.
+Como na `etapa V` é adicionada duas novas politicas de escalonamento, será apresentado 3 resultados, o primeiro sendo o **Roudin Robin (FIFO)**, o segundo **Menor job primeiro** e por fim **Maior job primeiro**. Devido a mudanças significativas no código o tempo de intercessoes em todas as politicas teve um aumento.
 
-<!-- ## Resultados das classes encontradas
+## Politicas
+
+### Roudin Robin (FIFO)
+
+![Scrennshot](imgs/res1.png "grafico tempo")
+![Scrennshot](imgs/res2.png "grafico tempo")
+
+### Menor job primeiro
+
+![Scrennshot](imgs/res1.png "grafico tempo")
+![Scrennshot](imgs/res2.png "grafico tempo")
+
+### Maior job primeiro
 
 ![Scrennshot](imgs/res1.png "grafico tempo")
 ![Scrennshot](imgs/res2.png "grafico tempo")
@@ -27,6 +39,6 @@ Como na `etapa V` é adicionada uma nova politica de escalonamento, será aprese
 | 0.001823 | 0.001989      | 0.016054     |
 | 0.000996 | 0.001080      | 0.014514     |
 | 0.000947 | 0.000985      | 0.016693     |
-| 0.001465 | 0.001158      | 0.017491     | -->
+| 0.001465 | 0.001158      | 0.017491     |
 
 </div>
