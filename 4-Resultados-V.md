@@ -6,8 +6,8 @@ Como na `etapa V` é adicionada duas novas politicas de escalonamento, será apr
 
 ## Roudin Robin (FIFO)
 
-![Scrennshot](imgs/res-fifo-1.png.png "grafico tempo")
-![Scrennshot](imgs/res-fifo-2.png.png "grafico tempo")
+![Scrennshot](imgs/res-fifo-1.png "grafico tempo")
+![Scrennshot](imgs/res-fifo-2.png "grafico tempo")
 
 ### Tempo
 
