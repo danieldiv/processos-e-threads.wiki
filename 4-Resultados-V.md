@@ -6,8 +6,6 @@ Como na `etapa V` é adicionada duas novas politicas de escalonamento, será apr
 
 # Politicas
 
-![Scrennshot](imgs/grafico-tempo-normalizado.png "grafico tempo fifo 1")
-
 ## Roudin Robin (FIFO)
 
 ![Scrennshot](imgs/res-f-1.png "grafico tempo fifo 1")
@@ -67,5 +65,9 @@ Como na `etapa V` é adicionada duas novas politicas de escalonamento, será apr
 | 0.000986 | 0.016176     | 0.001129      |
 | 0.001720 | 0.016481     | 0.001270      |
 | 0.001811 | 0.017046     | 0.001174      |
+
+## Analize da média dos tempos
+
+![Scrennshot](imgs/grafico-tempo-normalizado.png "grafico tempo fifo 1")
 
 </div>
