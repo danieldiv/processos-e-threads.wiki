@@ -61,7 +61,7 @@ Devido a semelhança no resultado das classes encontradas, as imagens não serã
 
 <!-- - No gráfico abaixo é possivel analizar a média dos tempos encontrados acima. Como o tempo foi dado em segundos e esta abaixo de zero, inicialmente foi multiplicado todos os valores por `1000` para ficar em um intervalo maior ou igual a zero, em seguida é feito o desvio padrão e também multiplicado por `1000` para manter o mesmo padrão. Após aplicar a normalização o resultado apresentou valores negativos, para corrigir foi somado `1` em cada valor do resultado. -->
 
-![Scrennshot](imgs/grafico-tempo-normalizado.png "grafico tempo fifo 1")
+![Scrennshot](imgs/grafico-tempo-normalizado-2.png "grafico tempo fifo 1")
 
 ### Tempo de leitura
 
