@@ -70,7 +70,7 @@ Como na `etapa V` é adicionada duas novas politicas de escalonamento, será apr
 
 - No gráfico abaixo é possivel analizar a média dos tempos encontrados acima. Como o tempo foi dado em segundos e esta abaixo de zero, inicialmente foi multiplicado todos os valores por `1000` para ficar em um intervalo maior ou igual a zero.
 
-- Para normalizar os dados se utilizou da formular [(X - min(X)) / (max(X) - min(X))](https://stats.stackexchange.com/questions/70553/what-does-normalization-mean-and-how-to-verify-that-a-sample-or-a-distribution). Onde o `X` representa o valor a ser normalizado, `min(X)` o menor valor das amostras e `max(X)` o maior valor da amostra.
+- Para normalizar os dados se utilizou da formular [(X - min(X)) / (max(X) - min(X))](https://stats.stackexchange.com/a/70554). Onde o `X` representa o valor a ser normalizado, `min(X)` o menor valor das amostras e `max(X)` o maior valor da amostra.
 
 - Apos a normalização o valor `X` fica em um intervalor entre **0** e **1**. Como alguns valores ficaram bem proximos de 0, foi soma `+1` para uma melhor visualização.
 
@@ -78,11 +78,17 @@ Como na `etapa V` é adicionada duas novas politicas de escalonamento, será apr
 
 ![Scrennshot](imgs/grafico-tempo-normalizado-1.png "grafico tempo fifo 1")
 
-> Analize feita utilizando todos os valores para normalizar
+> (Grafico 1) Analize feita utilizando todos os valores para normalizar
 
 ### Tempo de leitura
 
 - O tempo de leitura é separado do escalonador, portanto a média dos `10` tempos foi repassada para todas as politicas, sendo também possivel analizar valores iguais no tempo normalizado.
+
+## Analize da média dos tempos (separados)
+
+- Como no **Gráfico 1** não é possivel analizar com mais detalhes cada um dos `3` dados, foi feito um gráfico separado para que isso fosse possivel.
+
+![Scrennshot](imgs/grafico-tempo-normalizado-1-b.png "grafico tempo fifo 2")
 
 ### Tempo das intercessões
 
