@@ -85,6 +85,8 @@
 
 ### Funcionamento das Threads
 
+- Na `etapa V` o processamento principal acontecia no `Kernel`, nesta etapa ainda continua sendo, porém com a modificação de que para se chamar o Kernel é necessário passar primeiro pela `Thread`.
+
 - Equanto as threads do `produtor` ficam adicionando os valores retirados dos **pacotes** para dentro do `buffer`, as threads do `consumidor` ficam processando os seus dados, por se utilizar uma fila, ela cresce e decresce, logo, a execução do produtor continua enquando o fila de pacotes possuir dados e o consumidor fica executando até a fila de **pacotes** e **buffer** ficar vazia.
 
 - Como a fila possui a logica de primeiro a entrar primeiro a sair, o consumidor processa o primeiro dado a entrar na fila. Por estar em threads, pode acontecer da cache não ser preenchida a tempo para que possa ser consultada, logo, é provavél que o tempo de intercessão sejá maior.
