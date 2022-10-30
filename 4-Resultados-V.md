@@ -82,8 +82,4 @@ Como na `etapa V` é adicionada duas novas politicas de escalonamento, será apr
 
 > Para o funcionamento das politicas `Menor job primeiro` e `Maior job primeiro` é necessario a utilização de pacotes, o que aumenta a complexidade e o processamento, porém o ganho ao se utilizar os dados organizados é bastante visivél.
 
-### Tempo do processamento
-
-> É contabili
-
 </div>
