@@ -77,4 +77,18 @@
 
 ## Etapa VI
 
+- Nesta etapa será utilizado os pacotes criados na `etapa IV`, porém agora a forma como serão processados será diferente, ou seja, serão utilizadas `threads`. A logica da execução das threads esta seguindo modelo do **produtor e consumidor**.
+
+- Para que fosse possivel utilizar o modelo acima, foi necessario a utilizacao de **2** filas auliares, uma para armazenar os `pacotes` e outra para o `buffer`. A fila de pacotes possui as mesmas informações dos pacotes presentes no mapeamento. E como a fila não ordena os seus valores automaticamente assim como no `set`, ela ira manter o ordem que esta salva no mapeamento, ou seja, do **menor para o maior** ou do **maior para o menor**. A fila `buffer` é utilizada para armazenar os valores retirados da fila de pacotes, tanto o produtor quando o consumidor utilizam o fila `buffer`.
+
+> Para evitar o acesso não valido dentro da fila, foi utilizado semafores com mutex.
+
+### Funcionamento das Threads
+
+- Equanto as threads do `produtor` ficam adicionando os valores retirados dos **pacotes** para dentro do `buffer`, as threads do `consumidor` ficam processando os seus dados, por se utilizar uma fila, ela cresce e decresce, logo, a execução do produtor continua enquando o fila de pacotes possuir dados e o consumidor fica executando até a fila de **pacotes** e **buffer** ficar vazia.
+
+- Como a fila possui a logica de primeiro a entrar primeiro a sair, o consumidor processa o primeiro dado a entrar na fila. Por estar em threads, pode acontecer da cache não ser preenchida a tempo para que possa ser consultada, logo, é provavél que o tempo de intercessão sejá maior.
+
+> Foi utilizada uma quantidade de `3` threads para o produtor e consumidor
+
 </div>
