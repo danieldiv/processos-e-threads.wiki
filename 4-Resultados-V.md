@@ -68,7 +68,13 @@ Como na `etapa V` é adicionada duas novas politicas de escalonamento, será apr
 
 ## Analize da média dos tempos
 
-- No gráfico abaixo é possivel analizar a média dos tempos encontrados acima. Como o tempo foi dado em segundos e esta abaixo de zero, inicialmente foi multiplicado todos os valores por `1000` para ficar em um intervalo maior ou igual a zero, em seguida é feito o desvio padrão e também multiplicado por `1000` para manter o mesmo padrão. Após aplicar a normalização o resultado apresentou valores negativos, para corrigir foi somado `1` em cada valor do resultado.
+- No gráfico abaixo é possivel analizar a média dos tempos encontrados acima. Como o tempo foi dado em segundos e esta abaixo de zero, inicialmente foi multiplicado todos os valores por `1000` para ficar em um intervalo maior ou igual a zero.
+
+- Para normalizar os dados se utilizou da formular [(X - min(X)) / (max(X) - min(X))](https://stats.stackexchange.com/questions/70553/what-does-normalization-mean-and-how-to-verify-that-a-sample-or-a-distribution). Onde o `X` representa o valor a ser normalizado, `min(X)` o menor valor das amostras e `max(X)` o maior valor da amostra.
+
+- Apos a normalização o valor `X` fica em um intervalor entre **0** e **1**. Como alguns valores ficaram bem proximos de 0, foi soma `+1` para uma melhor visualização.
+
+<!-- , em seguida é feito o desvio padrão e também multiplicado por `1000` para manter o mesmo padrão. Após aplicar a normalização o resultado apresentou valores negativos, para corrigir foi somado `1` em cada valor do resultado. -->
 
 ![Scrennshot](imgs/grafico-tempo-normalizado-1.png "grafico tempo fifo 1")
 
