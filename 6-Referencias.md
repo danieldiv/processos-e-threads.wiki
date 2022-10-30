@@ -13,3 +13,5 @@
 [7] [Template com enum](https://stackoverflow.com/questions/60409984/c-enum-class-as-a-variable-template-parameter)
 
 [8] [Template com struct](https://www.daniweb.com/programming/software-development/threads/151412/template-class-and-struct)
+
+sdf
