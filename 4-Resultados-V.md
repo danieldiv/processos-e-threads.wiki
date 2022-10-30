@@ -76,8 +76,6 @@ Como na `etapa V` é adicionada duas novas politicas de escalonamento, será apr
 
 > Este gráfico apresenta com mais precisão o consumo de tempo das `3` observações.
 
-<!-- , em seguida é feito o desvio padrão e também multiplicado por `1000` para manter o mesmo padrão. Após aplicar a normalização o resultado apresentou valores negativos, para corrigir foi somado `1` em cada valor do resultado. -->
-
 ![Scrennshot](imgs/grafico-tempo-normalizado-1.png "grafico tempo fifo 1")
 
 > (Grafico 1) Analize feita utilizando todos os valores para normalizar
