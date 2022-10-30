@@ -77,7 +77,7 @@
 
 ## Etapa VI
 
-- Nesta etapa será utilizado os pacotes criados na `etapa IV`, porém agora a forma como serão processados será diferente, ou seja, serão utilizadas `threads`. A logica da execução das threads esta seguindo o modelo do **produtor e consumidor**.
+- Nesta etapa será utilizado os pacotes criados na `etapa V`, porém agora a forma como serão processados será diferente, ou seja, serão utilizadas `threads`. A logica da execução das threads esta seguindo o modelo do **produtor e consumidor**.
 
 - Para que fosse possivel utilizar o modelo acima, foi necessario a utilizacao de **2** filas auliares, uma para armazenar os `pacotes` e outra para o `buffer`. A fila de pacotes possui as mesmas informações dos pacotes presentes no mapeamento. E como a fila não ordena os seus valores automaticamente assim como no `set`, ela ira manter o ordem que esta salva no mapeamento, ou seja, do **menor para o maior** ou do **maior para o menor** dependendo da politica escolhida. A fila `buffer` é utilizada para armazenar os valores retirados da fila de `pacotes`, tanto o produtor quando o consumidor utilizam o fila `buffer`.
 
