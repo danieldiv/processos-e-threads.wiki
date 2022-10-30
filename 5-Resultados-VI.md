@@ -59,13 +59,9 @@ Devido a semelhança no resultado das classes encontradas, as imagens não serã
 
 ## Analize da média dos tempos
 
-<!-- - No gráfico abaixo é possivel analizar a média dos tempos encontrados acima. Como o tempo foi dado em segundos e esta abaixo de zero, inicialmente foi multiplicado todos os valores por `1000` para ficar em um intervalo maior ou igual a zero, em seguida é feito o desvio padrão e também multiplicado por `1000` para manter o mesmo padrão. Após aplicar a normalização o resultado apresentou valores negativos, para corrigir foi somado `1` em cada valor do resultado. -->
+- O gráfico abaixo foi gerado utilizando a formula da [Página 4](https://github.com/danieldiv/processos-e-threads/wiki/4-Resultados-V) para apresentar os dados entre `0` e `1`.
 
 ![Scrennshot](imgs/grafico-tempo-normalizado-3.png "grafico tempo fifo 1")
-
-### Tempo de leitura
-
-<!-- - O tempo de leitura é separado do escalonador, portanto a média dos `10` tempos foi repassada para todas as politicas, sendo também possivel analizar valores iguais no tempo normalizado. -->
 
 ### Tempo das intercessões
 

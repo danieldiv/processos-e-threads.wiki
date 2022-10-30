@@ -70,9 +70,11 @@ Como na `etapa V` é adicionada duas novas politicas de escalonamento, será apr
 
 - No gráfico abaixo é possivel analizar a média dos tempos encontrados acima. Como o tempo foi dado em segundos e esta abaixo de zero, inicialmente foi multiplicado todos os valores por `1000` para ficar em um intervalo maior ou igual a zero.
 
-- Para normalizar os dados se utilizou da formular [(X - min(X)) / (max(X) - min(X))](https://stats.stackexchange.com/a/70554). Onde o `X` representa o valor a ser normalizado, `min(X)` o menor valor das amostras e `max(X)` o maior valor da amostra.
+- Para normalizar os dados se utilizou da formula [(X - min(X)) / (max(X) - min(X))](https://stats.stackexchange.com/a/70554). Onde o `X` representa o valor a ser normalizado, `min(X)` o menor valor da amostra e `max(X)` o maior valor da amostra.
 
-- Apos a normalização o valor `X` fica em um intervalor entre **0** e **1**. Como alguns valores ficaram bem proximos de 0, foi soma `+1` para uma melhor visualização.
+- Apos a normalização o valor `X` fica em um intervalor entre **0** e **1**. Como alguns valores ficaram bem proximos de 0, foi somado `+1` para uma melhor visualização. Até esta etapa o sistema passa a maior parte do tempo fazendo intercessões.
+
+> Este gráfico apresenta com mais precisão o consumo de tempo das `3` observações.
 
 <!-- , em seguida é feito o desvio padrão e também multiplicado por `1000` para manter o mesmo padrão. Após aplicar a normalização o resultado apresentou valores negativos, para corrigir foi somado `1` em cada valor do resultado. -->
 
@@ -86,7 +88,9 @@ Como na `etapa V` é adicionada duas novas politicas de escalonamento, será apr
 
 ## Analize da média dos tempos (separados)
 
-- Como no **Gráfico 1** não é possivel analizar com mais detalhes cada um dos `3` dados, foi feito um gráfico separado para que isso fosse possivel, que pode ser conferido no **gráfico 2**.
+- Como no **Gráfico 1** não é possivel analizar com mais detalhes cada uma das `3` observações, foi feito um gráfico separado para que isso fosse possivel, que pode ser conferido no **gráfico 2**.
+
+- Para analizar
 
 ![Scrennshot](imgs/grafico-tempo-normalizado-1-b.png "grafico tempo fifo 2")
 
