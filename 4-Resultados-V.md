@@ -86,9 +86,11 @@ Como na `etapa V` é adicionada duas novas politicas de escalonamento, será apr
 
 ## Analize da média dos tempos (separados)
 
-- Como no **Gráfico 1** não é possivel analizar com mais detalhes cada um dos `3` dados, foi feito um gráfico separado para que isso fosse possivel.
+- Como no **Gráfico 1** não é possivel analizar com mais detalhes cada um dos `3` dados, foi feito um gráfico separado para que isso fosse possivel, que pode ser conferido no **gráfico 2**.
 
 ![Scrennshot](imgs/grafico-tempo-normalizado-1-b.png "grafico tempo fifo 2")
+
+> (Grafico 2) Dados da Leitura, Intercessoes e Processamentos analizados separadamente.
 
 ### Tempo das intercessões
 
