@@ -2,7 +2,7 @@
 
 Devido a semelhança no resultado das classes encontradas, as imagens não serão apresentadas nesta página. A analize do tempo agora esta mais detalhada, sendo possivel observar o tempo de chaveamento de processos quando se utiliza threads. A forma como se analiza as intercessões foi otimizada.
 
-> A analize dos tempos abaixo ainda não se utiliza uma memória primaria
+> A analize dos tempos abaixo ainda não se utiliza uma memória primaria.
 
 # Politicas
 
