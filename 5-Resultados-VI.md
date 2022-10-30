@@ -67,11 +67,11 @@ Devido a semelhança no resultado das classes encontradas, as imagens não serã
 
 ### Tempo de leitura
 
-- Como agora já se utiliza thread e algoritimos mais complexos, o tempo de leitura é o que gera menos impacto no tempo de execução.
+- Como agora já se utiliza **thread** e algoritimos mais complexos, o tempo de leitura é o que gera menos impacto no tempo de execução.
 
 ### Tempo do escalonamento
 
-- O tempo de escalonamento é o tempo total gasto para realizar todas as operacoes, sendo elas, processamento, chaveamento e intercessoes. Das `3` politicas analizadas, a `Fifo` não utiliza threads, logo a sua execução é mais simples, o que reduz em aproximadamente **50%** do tempo em relação as outras `2`.
+- O tempo de escalonamento é o tempo total gasto para realizar todas as operacoes, sendo elas, **processamento**, **chaveamento** e **intercessoes**. Das `3` politicas analizadas, a `Fifo` não utiliza threads, logo a sua execução é mais simples, o que reduz em aproximadamente **50%** do tempo em relação as outras `2`.
 
 > Provavelmente pelo pouca quantidade de dados, ao se utilizar a politica `Maior job primeiro`, a sua execução foi mais rápida em relação a politica `Menor job primeiro`.
 
@@ -85,6 +85,6 @@ Devido a semelhança no resultado das classes encontradas, as imagens não serã
 
 ### Tempo das intercessões
 
-- Pela complexidade ao se utilizar **threads**, as politicas `Menor job primeiro` e `Maior job primeiro` gastam mais tempo em relação a politica `Fifo` ao fazerem **intercessões**.
+- Pela complexidade ao se utilizar **threads** as politicas `Menor job primeiro` e `Maior job primeiro` gastam mais tempo em relação a politica `Fifo` ao fazerem **intercessões**.
 
 </div>
