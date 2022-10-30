@@ -1,15 +1,15 @@
-[Combinacoes](https://stackoverflow.com/questions/9430568/generating-combinations-in-c)
+[1] [Combinacoes](https://stackoverflow.com/questions/9430568/generating-combinations-in-c)
 
-[Formula normalizacao](https://stats.stackexchange.com/a/70554)
+[2] [Formula normalizacao](https://stats.stackexchange.com/a/70554)
 
-[Tempo utilizando chrono](https://cplusplus.com/reference/chrono/steady_clock/)
+[3] [Tempo utilizando chrono](https://cplusplus.com/reference/chrono/steady_clock/)
 
-[If de template](https://stackoverflow.com/questions/15199833/how-to-do-an-if-else-depending-type-of-type-in-c-template)
+[4] [If de template](https://stackoverflow.com/questions/15199833/how-to-do-an-if-else-depending-type-of-type-in-c-template)
 
-[Template com enum](https://stackoverflow.com/questions/60409984/c-enum-class-as-a-variable-template-parameter)
+[5] [Template com enum](https://stackoverflow.com/questions/60409984/c-enum-class-as-a-variable-template-parameter)
 
-[Gerar valor aleatorio](https://cplusplus.com/reference/random/shuffle_order_engine/seed/)
+[6] [Gerar valor aleatorio](https://cplusplus.com/reference/random/shuffle_order_engine/seed/)
 
-[Heranca](https://www.javatpoint.com/multiple-inheritance-in-cpp)
+[7] [Heranca](https://www.javatpoint.com/multiple-inheritance-in-cpp)
 
-[Template com struct](https://www.javatpoint.com/multiple-inheritance-in-cpp)
+[8] [Template com struct](https://www.daniweb.com/programming/software-development/threads/151412/template-class-and-struct)
