@@ -78,6 +78,8 @@ Como na `etapa V` é adicionada duas novas politicas de escalonamento, será apr
 
 ![Scrennshot](imgs/grafico-tempo-normalizado-1.png "grafico tempo fifo 1")
 
+> Analize feita utilizando todos os valores para normalizar
+
 ### Tempo de leitura
 
 - O tempo de leitura é separado do escalonador, portanto a média dos `10` tempos foi repassada para todas as politicas, sendo também possivel analizar valores iguais no tempo normalizado.
