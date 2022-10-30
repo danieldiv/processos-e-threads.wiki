@@ -4,9 +4,9 @@
 
 [3] [Tempo utilizando chrono](https://cplusplus.com/reference/chrono/steady_clock/)
 
-[4] [If de template](https://stackoverflow.com/questions/15199833/how-to-do-an-if-else-depending-type-of-type-in-c-template)
+[4] [Gerar valor aleatorio](https://cplusplus.com/reference/random/shuffle_order_engine/seed/)
 
-[5] [Gerar valor aleatorio](https://cplusplus.com/reference/random/shuffle_order_engine/seed/)
+[5] [If de template](https://stackoverflow.com/questions/15199833/how-to-do-an-if-else-depending-type-of-type-in-c-template)
 
 [6] [Heranca](https://www.javatpoint.com/multiple-inheritance-in-cpp)
 
