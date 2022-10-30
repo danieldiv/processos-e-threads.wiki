@@ -63,10 +63,28 @@ Devido a semelhança no resultado das classes encontradas, as imagens não serã
 
 ![Scrennshot](imgs/grafico-tempo-normalizado-3.png "grafico tempo fifo 1")
 
+> (Gráfico 3)
+
+### Tempo de leitura
+
+- Como agora já se utiliza thread e algoritimos mais complexos, o tempo de leitura é o que gera menos impacto no tempo de execução.
+
+### Tempo do escalonamento
+
+- O tempo de escalonamento é o tempo total gasto para realizar todas as operacoes, sendo elas, processamento, chaveamento e intercessoes. Das `3` politicas analizadas, a `Fifo` não utiliza threads, logo a sua execução é mais simples, o que reduz em aproximadamente **50%** do tempo em relação as outras `2`.
+
+> Provavelmente pelo pouca quantidade de dados, ao se utilizar a politica `Maior job primeiro`, a sua execução foi mais rápida em relação a politica `Menor job primeiro`.
+
+### Tempo do processamento
+
+- Como o tempo de processamento é obtido por (escalonamento - chaveamento - intercessoes), ele apresentou um resultado bastante similiar para as `3` politicas.
+
+### Tempo de chaveamento
+
+- Quando se faz chavemento de processos nas threads, o tempo de intercessão é contabilizado junto, portanto foi retirado do tempo de chaveamento para uma analize mais precisa. O tempo de chaveamento na politica `Fifo` esta em `0` pois nela não se utiliza **threads**. Assim como no escalonamento, no chaveamento o tempo da politica `Maior job primeiro` também apresentou uma redução em relação ao `Menor job primeiro`.
+
 ### Tempo das intercessões
 
-<!-- - Apesar do tempo de **intercessões** analizado estar abaixo de `0`, apos fazer a normalização é possivel observar que ao se utilizar a politica `Fifo` no escalonador ela gasta mais do que o dobro se comparado com a politica `Menor job primeiro`. O tempo do `Maior job primeiro` esta um pouco abaixo em relação ao `Menor job primeiro`, o que deve ter sido causado pela pouca quantidade de dados processados. Já ao analizar o tempo de **processamento**, a politica `Menor job primeiro` passa pouco tempo fazendo processamento, o que faz sentido, já que ela passa mais tempo fazendo intercessões em comparação com `Maior job primeiro`.
-
-> Para o funcionamento das politicas `Menor job primeiro` e `Maior job primeiro` é necessario a utilização de pacotes, o que aumenta a complexidade e o processamento, porém o ganho ao se utilizar os dados organizados é bastante visivél. -->
+- Pela complexidade ao se utilizar **threads**, as politicas `Menor job primeiro` e `Maior job primeiro` gastam mais tempo em relação a politica `Fifo` ao fazerem **intercessões**.
 
 </div>
