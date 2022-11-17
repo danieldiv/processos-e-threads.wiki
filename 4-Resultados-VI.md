@@ -59,7 +59,7 @@ Devido a semelhança no resultado das classes encontradas, as imagens não serã
 
 ## Analize da média dos tempos
 
-- O gráfico abaixo foi gerado utilizando a formula da [Página 4](https://github.com/danieldiv/processos-e-threads/wiki/4-Resultados-V) para apresentar os dados entre `0` e `1`.
+- O gráfico abaixo foi gerado utilizando a formula da [Página 3](https://github.com/danieldiv/processos-e-threads/wiki/3-Resultados-V) para apresentar os dados entre `0` e `1`.
 
 ![Scrennshot](imgs/grafico-tempo-normalizado-3.png "grafico tempo fifo 1")
 
