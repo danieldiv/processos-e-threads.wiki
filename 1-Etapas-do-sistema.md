@@ -95,4 +95,12 @@
 
 ### Memoria auxiliar
 
+- Para tentar simular uma memoria auxiliar é necessário que as threads estejam funcionando, pois sera feita algumas modificações no `kernel` e em `mythread`.
+
+- As modificações no `kernel` será feita onde faz a verificação de um processo envolvendo cache e intercessões quando necessario. Agora toda essa execução é feita em partes, com check da **cache, dados e classe**, e para cada uma das três é verificado o tempo de `QUANTUN` que para fazer os testes foi de 30 microssegundos. Caso o tempo seja maior do que o `QUANTUN` é retornado para a trhead que a chamou e em `mythread` é coloca o processo novamente na fila quando necessario.
+
+- Os possiveis problemas que poderia ter quando um processo que ja inicializou a verificação de cache e dados seria a repetição das verificações, portanto é utilizado uma struct `content_processo` para armazenar ate qual verificação foi realizada para quando retornar o seu processamento seja possivel continuar de onde parou.
+
+> Como o tempo é muito rápido, cada uma das `3` verificações iniciam e finalizou, so após é verificado se passou ou não o tempo de `QUANTUN`.
+
 </div>
