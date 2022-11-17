@@ -73,7 +73,7 @@
 
 > Ao se utilizar pacotes os processos passam a ser preemptivos e cada pacote será processado separadamente
 
-- Para fazer as politicas funcionarem, foram feitas modificações em quase todo o código, e por consequencia a complexidade do sistema aumentou bastante, o que se fez necessário a utilização de templates para melhor aproveitamento das chamadas das funções. Apesar de estar mais complexo, o ganho de performance é consideravel, o que pode se conferido na pagina [Resultados V](https://github.com/danieldiv/processos-e-threads/wiki/4-Resultados-V).
+- Para fazer as politicas funcionarem, foram feitas modificações em quase todo o código, e por consequencia a complexidade do sistema aumentou bastante, o que se fez necessário a utilização de templates para melhor aproveitamento das chamadas das funções. Apesar de estar mais complexo, o ganho de performance é consideravel, o que pode se conferido na pagina [Resultados V](https://github.com/danieldiv/processos-e-threads/wiki/3-Resultados-V).
 
 ## Etapa VI
 
