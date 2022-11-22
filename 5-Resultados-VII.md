@@ -28,4 +28,6 @@
 
 > O tempo de escalonamento é a soma de processamento, chaveamento e intercessoes
 
+> O tempo de leitura não está junto com o tempo de escalonamento, e em alguns casos o tempo de leitura é muito alto, o que não foi possível indentificar o motivo dessa ocorrência.
+
 ![Scrennshot](imgs/grafico-tempo-normalizado-5.png "grafico tempo normalizado 4")
