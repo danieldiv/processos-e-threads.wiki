@@ -1,5 +1,7 @@
 ## Analize de tempo utilizando 100 valores para calcular a média de cada entrada da thread
 
+- A quantidade de thread `1` representada `1` thread para o **produtor** e outra para o **consumidor**. O máximo de threads utilizadas foi de `200`, ou seja, `100` para o **produtor** e `100` para o **consumidor**
+
 | Threads | Leitura  | Escalonamento | Processamento | Chaveamento | Intercessoes |
 | ------- | -------- | ------------- | ------------- | ----------- | ------------ |
 | 1       | 0.000669 | 0.011346      | 0.002320      | 0.006659    | 0.002367     |
@@ -19,5 +21,9 @@
 | 100     | 0.000980 | 0.023888      | 0.003025      | 0.017222    | 0.003641     |
 
 ### Analise pelo gráfico
+
+- A média dos tempos foi realizado no ambiente disponibilizado pelo git, e nele a utilização de 9 threads apresentou o melhor resultado em comparacao com as demais.
+
+> Mesmo utilizando 1 thread para
 
 ![Scrennshot](imgs/grafico-tempo-normalizado-5.png "grafico tempo normalizado 4")
