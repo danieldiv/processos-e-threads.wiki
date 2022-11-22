@@ -18,4 +18,6 @@
 | 50      | 0.000957 | 0.016691      | 0.002624      | 0.011306    | 0.002761     |
 | 100     | 0.000980 | 0.023888      | 0.003025      | 0.017222    | 0.003641     |
 
+### Analise pelo gráfico
+
 ![Scrennshot](imgs/grafico-tempo-normalizado-5.png "grafico tempo normalizado 4")
