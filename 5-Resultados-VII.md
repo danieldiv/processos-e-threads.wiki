@@ -24,6 +24,8 @@
 
 - A média dos tempos foi realizado no ambiente disponibilizado pelo git, e nele a utilização de 9 threads apresentou o melhor resultado em comparacao com as demais.
 
-> Mesmo utilizando 1 thread para
+- A medida que a quantidade de threads vai aumentando o gasto em chaveamento também aumenta até atingir 3 threads, depois ela começa a reduzir até chegar em 9 threads, valores acima de 9 threads o custo do escalonador passa a maior parte do tempo fazendo chaveamento.
+
+> O tempo de escalonamento é a soma de processamento, chaveamento e intercessoes
 
 ![Scrennshot](imgs/grafico-tempo-normalizado-5.png "grafico tempo normalizado 4")
