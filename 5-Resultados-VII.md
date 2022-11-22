@@ -1,3 +1,5 @@
+## Analize de média de tempo utilizando 100 valores para cada entrada da thread
+
 | Threads | Leitura  | Escalonamento | Processamento | Chaveamento | Intercessoes |
 | ------- | -------- | ------------- | ------------- | ----------- | ------------ |
 | 1       | 0.000669 | 0.011346      | 0.002320      | 0.006659    | 0.002367     |
