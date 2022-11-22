@@ -1,4 +1,4 @@
-## Analize de tempo utilizando 100 valores para para calcular a média de cada entrada da thread
+## Analize de tempo utilizando 100 valores para calcular a média de cada entrada da thread
 
 | Threads | Leitura  | Escalonamento | Processamento | Chaveamento | Intercessoes |
 | ------- | -------- | ------------- | ------------- | ----------- | ------------ |
