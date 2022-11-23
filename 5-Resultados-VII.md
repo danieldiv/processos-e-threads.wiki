@@ -31,6 +31,8 @@
 
 - A partir de `30`, colocar mais **_threads_** aumenta o tempo de chaveamento, não possuindo vantagens ter muitas **_threads_** para o sistema de classificação com `50` dados para classificar.
 
+> Se fizer uma média entre 6 e 20 threads, a quantidade de threads seria de 13 threads.
+
 - Como a codificação esta utilizando template, é necessário limpar os dados do build antes de compilar, porém, quando se compila a primeira vez pode ter alterações nos resultados, como o tempo de leitura, que é mais rápido em relação aos demais e em alguns casos ele passa a ter um custo muito alto.
 
 - Portanto foi feito o **clean** dos dados, a **compilação** e depois a sua **execução**.
