@@ -4,21 +4,22 @@
 
 | Threads | Leitura  | Escalonamento | Processamento | Chaveamento | Intercessoes |
 | ------- | -------- | ------------- | ------------- | ----------- | ------------ |
-| 1       | 0.000669 | 0.011346      | 0.002320      | 0.006659    | 0.002367     |
-| 2       | 0.003695 | 0.013264      | 0.002251      | 0.008623    | 0.002390     |
-| 3       | 0.001805 | 0.016401      | 0.002602      | 0.010922    | 0.002877     |
-| 4       | 0.000854 | 0.015516      | 0.002461      | 0.010505    | 0.002550     |
-| 5       | 0.000928 | 0.013583      | 0.002936      | 0.008282    | 0.002366     |
-| 6       | 0.001397 | 0.012765      | 0.002228      | 0.008292    | 0.002245     |
-| 7       | 0.000948 | 0.012290      | 0.002340      | 0.007613    | 0.002337     |
-| 8       | 0.000594 | 0.012829      | 0.002409      | 0.008257    | 0.002163     |
-| 9       | 0.000999 | 0.010240      | 0.002206      | 0.005863    | 0.002170     |
-| 10      | 0.005415 | 0.010558      | 0.002386      | 0.006015    | 0.002156     |
-| 15      | 0.001531 | 0.013087      | 0.002592      | 0.007982    | 0.002513     |
-| 20      | 0.000943 | 0.012452      | 0.002324      | 0.007808    | 0.002320     |
-| 30      | 0.001189 | 0.014100      | 0.002367      | 0.009253    | 0.002480     |
-| 50      | 0.000957 | 0.016691      | 0.002624      | 0.011306    | 0.002761     |
-| 100     | 0.000980 | 0.023888      | 0.003025      | 0.017222    | 0.003641     |
+| 1       | 0.000976 | 0.012899      | 0.002453      | 0.008217    | 0.002229     |
+| 2       | 0.000997 | 0.014967      | 0.002792      | 0.009565    | 0.002610     |
+| 3       | 0.001116 | 0.014208      | 0.002528      | 0.009163    | 0.002517     |
+| 4       | 0.000595 | 0.014767      | 0.002506      | 0.009880    | 0.002381     |
+| 5       | 0.000850 | 0.013516      | 0.002316      | 0.008622    | 0.002578     |
+| 6       | 0.000675 | 0.010156      | 0.002396      | 0.005698    | 0.002062     |
+| 7       | 0.000774 | 0.010961      | 0.002206      | 0.006761    | 0.001995     |
+| 8       | 0.000590 | 0.010783      | 0.002395      | 0.006256    | 0.002132     |
+| 9       | 0.000651 | 0.010643      | 0.002282      | 0.006373    | 0.001988     |
+| 10      | 0.000651 | 0.010761      | 0.002394      | 0.006362    | 0.002006     |
+| 15      | 0.001148 | 0.010442      | 0.002210      | 0.006125    | 0.002107     |
+| 20      | 0.000597 | 0.010294      | 0.002284      | 0.006006    | 0.002004     |
+| 30      | 0.000638 | 0.011177      | 0.002184      | 0.006828    | 0.002165     |
+| 50      | 0.000829 | 0.014451      | 0.002393      | 0.009595    | 0.002463     |
+| 100     | 0.000986 | 0.016806      | 0.002285      | 0.011797    | 0.002725     |
+| 200     | 0.000640 | 0.023540      | 0.002412      | 0.017989    | 0.003139     |
 
 ### Analise pelo gráfico
 
@@ -26,8 +27,10 @@
 
 - A medida que a quantidade de threads vai aumentando o gasto em chaveamento também aumenta até atingir 3 threads, depois ela começa a reduzir até chegar em 9 threads, valores acima de 9 threads o custo do escalonador passa a maior parte do tempo fazendo chaveamento.
 
+- Como a codificação esta utilizando template, é necessário limpar os dados do build antes de compilar, porém, quando se compila a primeira vez pode ter alterações nos resultados, como o tempo de leitura, que é mais rápido em relação aos demais e em alguns casos ele passa a ter um custo muito alto.
+
+- Portanto foi feito o **clean** dos dados e depois é executado o **make run** .
+
 > O tempo de escalonamento é a soma de processamento, chaveamento e intercessoes
 
-> O tempo de leitura não está junto com o tempo de escalonamento, e em alguns casos o tempo de leitura é muito alto, sendo que não foi possível indentificar o motivo dessa ocorrência.
-
-![Scrennshot](imgs/grafico-tempo-normalizado-5.png "grafico tempo normalizado 4")
+![Scrennshot](imgs/grafico-tempo-normalizado-4.png "grafico tempo normalizado 4")
