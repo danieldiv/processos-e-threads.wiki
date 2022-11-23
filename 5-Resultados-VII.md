@@ -25,11 +25,11 @@
 
 - A média dos tempos foi realizado no ambiente disponibilizado pelo git.
 
-- A analise é possivel fazer em 3 partes, a primeira é quando se utiliza poucas threads e vai aumentando a sua quantidade, que até 5 threads começa a ter uma redução em relação as anteriores porém é mais lento do que se utilizar apenas uma thread.
+- A analise é possivel fazer em `3 partes`, a primeira é quando se utiliza poucas **_threads_** e vai aumentando a sua quantidade, que até `5` **_threads_** começa a ter uma redução em relação as anteriores porém é mais lento do que se utilizar apenas uma thread.
 
-- Entre 6 e 20 threads é possível observar o ganho que se tem ao se utilizar multiprogramação, com 30 threads ainda possui um ganho significativo porém menor do que o seu anterior.
+- Entre `6` e `20` **_threads_** é possível observar o ganho que se tem ao se utilizar multiprogramação, com `30` **_threads_** ainda possui um ganho significativo porém menor do que o seu anterior.
 
-- A partir de 30, colocar mais threads aumenta o tempo de chaveamento, não possuindo vantagens ter muitas threads para o sistema de classificação com 50 dados para classificar.
+- A partir de `30`, colocar mais **_threads_** aumenta o tempo de chaveamento, não possuindo vantagens ter muitas **_threads_** para o sistema de classificação com `50` dados para classificar.
 
 - Como a codificação esta utilizando template, é necessário limpar os dados do build antes de compilar, porém, quando se compila a primeira vez pode ter alterações nos resultados, como o tempo de leitura, que é mais rápido em relação aos demais e em alguns casos ele passa a ter um custo muito alto.
 
