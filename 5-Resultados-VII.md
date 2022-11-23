@@ -33,4 +33,4 @@
 
 > O tempo de escalonamento é a soma de processamento, chaveamento e intercessoes
 
-![Scrennshot](imgs/grafico-tempo-normalizado-4.png "grafico tempo normalizado 4")
+![Scrennshot](imgs/grafico-tempo-normalizado-6.png "grafico tempo normalizado 4")
