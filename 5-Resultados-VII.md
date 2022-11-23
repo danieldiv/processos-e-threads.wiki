@@ -23,13 +23,17 @@
 
 ### Analise pelo gráfico
 
-- A média dos tempos foi realizado no ambiente disponibilizado pelo git, e nele a utilização de 9 threads apresentou o melhor resultado em comparacao com as demais.
+- A média dos tempos foi realizado no ambiente disponibilizado pelo git.
 
-- A medida que a quantidade de threads vai aumentando o gasto em chaveamento também aumenta até atingir 3 threads, depois ela começa a reduzir até chegar em 9 threads, valores acima de 9 threads o custo do escalonador passa a maior parte do tempo fazendo chaveamento.
+- A analise é possivel fazer em 3 partes, a primeira é quando se utiliza poucas threads e vai aumentando a sua quantidade, que até 5 threads começa a ter uma redução em relação as anteriores porém é mais lento do que se utilizar apenas uma thread.
+
+- Entre 6 e 20 threads é possível observar o ganho que se tem ao se utilizar multiprogramação, com 30 threads ainda possui um ganho significativo porém menor do que o seu anterior.
+
+- A partir de 30, colocar mais threads aumenta o tempo de chaveamento, não possuindo vantagens ter muitas threads para o sistema de classificação com 50 dados para classificar.
 
 - Como a codificação esta utilizando template, é necessário limpar os dados do build antes de compilar, porém, quando se compila a primeira vez pode ter alterações nos resultados, como o tempo de leitura, que é mais rápido em relação aos demais e em alguns casos ele passa a ter um custo muito alto.
 
-- Portanto foi feito o **clean** dos dados e depois é executado o **make run** .
+- Portanto foi feito o **clean** dos dados, a **compilação** e depois a sua **execução**.
 
 > O tempo de escalonamento é a soma de processamento, chaveamento e intercessoes
 
