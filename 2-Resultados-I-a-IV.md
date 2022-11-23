@@ -1,5 +1,3 @@
-<div align="justify">
-
 ## Resultados das classes encontradas
 
 ![Scrennshot](imgs/res1.png "grafico tempo 1")
@@ -28,5 +26,3 @@
 | 0.001465 | 0.001158      | 0.017491     |
 
 ![Scrennshot](imgs/grafico_tempo.png "grafico tempo")
-
-</div>

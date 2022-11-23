@@ -1,5 +1,3 @@
-<div align="justify">
-
 Como na `etapa V` é adicionada duas novas politicas de escalonamento, será apresentado 3 resultados, o primeiro sendo o **Roudin Robin (FIFO)**, o segundo **Menor job primeiro** e por fim **Maior job primeiro**. Devido a mudanças significativas no código o tempo de intercessoes em todas as politicas teve um aumento. O tempo observado esta em segundos.
 
 > A leitura dos arquivos `D` e `T` ocorrem apenas uma vez na execução do código, portanto para analizar o tempo de leitura se fez necessário executar a aplicação **10** vezes.
@@ -99,5 +97,3 @@ Como na `etapa V` é adicionada duas novas politicas de escalonamento, será apr
 - Apesar do tempo de **intercessões** analizado estar abaixo de `0`, apos fazer a normalização é possivel observar que ao se utilizar a politica `Fifo` no escalonador ela gasta mais do que o dobro se comparado com a politica `Menor job primeiro`. O tempo do `Maior job primeiro` esta um pouco abaixo em relação ao `Menor job primeiro`, o que deve ter sido causado pela pouca quantidade de dados processados. Já ao analizar o tempo de **processamento**, a politica `Menor job primeiro` passa pouco tempo fazendo processamento, o que faz sentido, já que ela passa mais tempo fazendo intercessões em comparação com `Maior job primeiro`.
 
 > Para o funcionamento das politicas `Menor job primeiro` e `Maior job primeiro` é necessario a utilização de pacotes, o que aumenta a complexidade e o processamento, porém o ganho ao se utilizar os dados organizados é bastante visivél.
-
-</div>

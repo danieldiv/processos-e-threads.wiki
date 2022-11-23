@@ -1,5 +1,3 @@
-<div align="justify">
-
 Devido a semelhança no resultado das classes encontradas, as imagens não serão apresentadas nesta página. A analize do tempo agora esta mais detalhada, sendo possivel observar o tempo de chaveamento de processos quando se utiliza threads. A forma como se analiza as intercessões foi otimizada.
 
 > A analize dos tempos abaixo ainda não se utiliza uma memória primaria.
@@ -86,5 +84,3 @@ Devido a semelhança no resultado das classes encontradas, as imagens não serã
 ### Tempo das intercessões
 
 - Pela complexidade ao se utilizar **threads** as politicas `Menor job primeiro` e `Maior job primeiro` gastam mais tempo em relação a politica `Fifo` ao fazerem **intercessões**.
-
-</div>

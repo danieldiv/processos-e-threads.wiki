@@ -1,5 +1,3 @@
-<div align="justify">
-
 ## Etapa I
 
 - Na etapa I é trabalhado a tokenização e mapeamento do arquivo `D`, fazendo a leitura linha a linha do arquivo onde as 4 primeiras colunas irá representar as chaves da hash `itens`, possuindo as linhas onde as chaves aparecem como valores, e a coluna 5 irá reprentar as `classes`.
@@ -102,5 +100,3 @@
 - Os possiveis problemas que poderia ter quando um processo que ja inicializou a verificação de cache e dados seria a repetição das verificações, portanto é utilizado uma struct `content_processo` para armazenar até qual verificação foi realizada para quando retornar o seu processamento seja possivel continuar de onde parou.
 
 > Como o tempo é muito rápido, cada uma das `3` verificações inicia e finaliza, so após é verificado se passou ou não o tempo de `QUANTUN`.
-
-</div>
