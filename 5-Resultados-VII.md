@@ -2,6 +2,8 @@
 
 - A quantidade de thread `1` representada `1` thread para o **produtor** e outra para o **consumidor**. O máximo de threads utilizadas foi de `200`, ou seja, `100` para o **produtor** e `100` para o **consumidor**
 
+### Dados colentados utilizando ambiente do git
+
 | Threads | Leitura  | Escalonamento | Processamento | Chaveamento | Intercessoes |
 | ------- | -------- | ------------- | ------------- | ----------- | ------------ |
 | 1       | 0.000976 | 0.012899      | 0.002453      | 0.008217    | 0.002229     |
@@ -21,7 +23,7 @@
 | 100     | 0.000986 | 0.016806      | 0.002285      | 0.011797    | 0.002725     |
 | 200     | 0.000640 | 0.023540      | 0.002412      | 0.017989    | 0.003139     |
 
-### Gráfico utilizando linux ubuntu
+### Dados colentados utilizando notebook linux ubuntu
 
 - i7 2GHz 4 nucleos, 6GB RAM
 
@@ -44,7 +46,7 @@
 | 100     | 0.000626 | 0.017062      | 0.002569      | 0.011464    | 0.003029     |
 | 200     | 0.000628 | 0.024151      | 0.002653      | 0.017829    | 0.003669     |
 
-### Analise pelo gráfico
+### Analise pelo gráfico (ambiente: Git)
 
 - A média dos tempos foi realizado no ambiente disponibilizado pelo git.
 
@@ -59,6 +61,10 @@
 - Como a codificação esta utilizando template, é necessário limpar os dados do build antes de compilar, porém, quando se compila a primeira vez pode ter alterações nos resultados, como o tempo de leitura, que é mais rápido em relação aos demais e em alguns casos ele passa a ter um custo muito alto.
 
 - Portanto foi feito o **clean** dos dados, a **compilação** e depois a sua **execução**.
+
+### Analise pelo gráfico (ambiente: Notebook)
+
+- A primeira diferença que é possivel observar é que agora utilizar apenas `1` thread é mais rapido, a medida que vai aumentando a quantidade de threads, o tempo de chaveamento também aumenta, entre `15` e `30` tem um redução do chaveamento mas a partir de `30` aumentar as threads irá novamente aumentar o tempo de chaveamento.
 
 > O tempo de escalonamento é a soma de processamento, chaveamento e intercessoes
 
