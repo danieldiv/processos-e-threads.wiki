@@ -21,6 +21,10 @@
 | 100     | 0.000986 | 0.016806      | 0.002285      | 0.011797    | 0.002725     |
 | 200     | 0.000640 | 0.023540      | 0.002412      | 0.017989    | 0.003139     |
 
+### Gráfico utilizando linux ubuntu
+
+- i7 2GHz 4 nucleos, 6GB RAM
+
 | Threads | Leitura  | Escalonamento | Processamento | Chaveamento | Intercessoes |
 | ------- | -------- | ------------- | ------------- | ----------- | ------------ |
 | 1       | 0.000656 | 0.010482      | 0.002467      | 0.005429    | 0.002586     |
@@ -40,10 +44,6 @@
 | 100     | 0.000626 | 0.017062      | 0.002569      | 0.011464    | 0.003029     |
 | 200     | 0.000628 | 0.024151      | 0.002653      | 0.017829    | 0.003669     |
 
-### Gráfico utilizando linux ubuntu
-
-- i7 2GHz 4 nucleos, 6GB RAM,
-
 ### Analise pelo gráfico
 
 - A média dos tempos foi realizado no ambiente disponibilizado pelo git.
@@ -62,4 +62,10 @@
 
 > O tempo de escalonamento é a soma de processamento, chaveamento e intercessoes
 
-![Scrennshot](imgs/grafico-tempo-normalizado-6.png "grafico tempo normalizado 4")
+### Gráfico gerado a partir dos dados compilados pelo git
+
+![Scrennshot](imgs/grafico-tempo-normalizado-6.png "grafico tempo normalizado 6")
+
+### Gráfico gerado a partir dos dados compilados pelo notebook
+
+![Scrennshot](imgs/grafico-tempo-normalizado-7.png "grafico tempo normalizado 7")
