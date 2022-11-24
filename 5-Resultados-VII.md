@@ -68,7 +68,7 @@
 
 > O tempo de escalonamento é a soma de processamento, chaveamento e intercessoes
 
-### Gráfico gerado a partir dos dados compilados pelo git
+### Gráfico gerado a partir dos dados compilados pelo ambiente do git
 
 ![Scrennshot](imgs/grafico-tempo-normalizado-6.png "grafico tempo normalizado 6")
 
